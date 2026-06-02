@@ -1,0 +1,52 @@
+[project]
+name = "yandex-direct-mcp"
+version = "1.0.0"
+description = "MCP-сервер для Yandex.Direct API v5 + Wordstat — 48 инструментов для управления контекстной рекламой через Model Context Protocol"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Verkhozin Marketing" }]
+keywords = [
+    "yandex",
+    "yandex-direct",
+    "mcp",
+    "model-context-protocol",
+    "ads",
+    "advertising",
+    "ppc",
+    "wordstat",
+]
+dependencies = [
+    "mcp>=1.0.0",
+    "requests>=2.31.0",
+    "structlog>=24.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "black>=24.0.0",
+    "ruff>=0.5.0",
+    "mypy>=1.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/demokrat90/yandex-direct-mcp"
+Repository = "https://github.com/demokrat90/yandex-direct-mcp"
+
+[build-system]
+requires = ["setuptools>=70.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["yandex_direct"]
+
+[tool.black]
+line-length = 88
+target-version = ["py310"]
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W"]

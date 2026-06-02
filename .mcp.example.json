@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "yandex-direct": {
+      "command": "python",
+      "args": ["/ABSOLUTE/PATH/TO/yandex-direct-mcp/run_server.py"],
+      "env": {
+        "YANDEX_DIRECT_TOKEN": "ВАШ_OAUTH_ТОКЕН",
+        "YANDEX_DIRECT_SANDBOX": "false"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+*.egg
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+ENV/
+
+# Секреты и локальные конфиги
+.env
+.mcp.json
+*.pem
+*.p12
+*-key.json
+
+# Кэши инструментов
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+
+# ОС / редакторы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
